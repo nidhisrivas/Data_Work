@@ -1,0 +1,8 @@
+numpy>=1.26.0
+PyYAML==6.0.3
+requests==2.33.1
+pandas== 3.0.2
+python-dotenv==1.2.2
+python-csv==0.0.14
+matplotlib==3.10.9
+seaborn==0.13.2
